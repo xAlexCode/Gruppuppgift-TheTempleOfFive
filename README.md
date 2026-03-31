@@ -6,7 +6,11 @@ Welcome to **The Temple of Five**, a digital escape room and atmospheric puzzle 
 
 ## About the Game
 
-In a future where cities collapsed and the jungle reclaimed the world, one structure still breathes with dormant power. The Temple of Five Elements holds ancient survival tech — sealed behind trials of Wood, Fire, Earth, Metal, and Water. Solve the puzzles, collect the sacred artifacts, and unlock the temple's final secret. Each chamber features its own puzzle and gameplay mechanic designed to test the player's logic, observation, and reflexes.
+In a future where cities collapsed and the jungle reclaimed the world, one structure still breathes with dormant power. The Temple of Five Elements holds ancient survival tech sealed behind trials of Wood, Fire, Earth, Metal, and Water. These are the Wu Xing, the Five Phases: not just elements, but forces in motion  growth, transformation, stability, structure, and flow. To restore balance, you must pass each chamber and retrieve the tool bound to its phase.
+
+But the temple does not reward effort alone. It rewards timing. Move too slowly, and a mechanism misaligns. A seal cracks. An element returns imperfect. Collect the true five, complete the cycle, and the final altar will open. Fail, and the temple will send you back to the chamber that broke the balance.
+
+Restore the balance or leave with nothing.
 
 ### **Core Features**
 
@@ -15,6 +19,35 @@ In a future where cities collapsed and the jungle reclaimed the world, one struc
 - **Real-time Scoring:** Progress tracking with a highscore system based on speed and accuracy.
 - **Full Accessibility:** Designed for both mouse and keyboard navigation (ARIA-compliant).
 - **Responsive Design:** Optimized for various screen sizes, from desktop to mobile.
+
+## My Contribution
+
+My role in the project focused on front‑end development and interaction logic across the game. I worked both on individual chambers and the project as whole.
+
+My contributions included:
+- Developing and building the Metal chamber (logic, UI, interaction flow)
+- Developing and building the Final Validation chamber, which extends the Metal chamber’s slot‑based logic
+- Organizing the structure the project’s folder and architecture
+- Alot of debugging and troubleshooting across multiple rooms
+- Contributing to UI consistency, component behavior and interaction polish
+- Supporting the team with logical flow, naming conventions and maintainable code patterns
+
+### Metal Chamber
+The Metalroom is a memory challenge inspired by Simon Says, where the player must observe and reproduce a sequence of color signals. The room introduces time pressure, increasing difficulty across three levels, and strict input control to ensure the player cannot interact until each sequence has fully played. Using keyboard navigation, the player selects colors in the correct order to progress, with mistakes tracked and immediate feedback provided. Completing all levels successfully unlocks the next chamber.
+![Metal chamber](<metalchamber.jpg>)
+
+The chamber features:
+- A six‑slot selection system
+- Metal inspired colors (iron, copper, gold, emerald, steel)
+- Keyboard‑driven navigation for accessibility
+- A highlight system that guides player focus
+- Real‑time feedback and a clear fail‑and‑retry loop
+- The room’s interaction design emphasizes structure and deliberate decision‑making, mirroring the Metal element’s meaning.
+
+### Final validation chamber
+The Final Room is a logic‑based placement challenge where the player must arrange the five collected artifacts from the elemental chambers in the correct order. Each artifact reflects the player’s performance in its room and can be either correct or incorrect. Using keyboard navigation, the player places the artifacts into five slots and validates the arrangement. A perfect order with all true artifacts leads to victory, while any mistake sends the player to the Game Over room to replay failed chambers.
+![Final chamber](<finalchamber.jpg>)
+
 
 ## How to Play
 
